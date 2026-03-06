@@ -1,4 +1,4 @@
-# BarberSync 🪒
+# BarberConnect 🪒
 
 A full-stack MERN application that connects customers with barbers for easy appointment booking and management.
 
